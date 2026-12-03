@@ -1,0 +1,14 @@
+{
+  "slug": "Raikov",
+  "issue": "TuriMath/raikov-theorem#1",
+  "tier": 3,
+  "source": "Raikov 1937; Linnik-Ostrovskii Ch. 1; Lukacs Characteristic Functions 8.2",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Complex.borelCaratheodory", "Differentiable.exists_eq_polynomial_eval_of_isBigO_pow", "Differentiable.isExactOn_univ", "HasFPowerSeriesAt.eq_formalMultilinearSeries", "FormalMultilinearSeries.ofScalars", "tsum_mul_tsum_eq_tsum_sum_antidiagonal_of_summable_norm", "Measure.ae_ae_of_ae_prod", "indepFun_iff_map_prod_eq_prod_map_map", "IndepFun.measure_inter_preimage_eq_mul", "ProbabilityTheory.hasSum_one_poissonMeasure"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "First proof in Lean (no prior formalization found). Route: generating functions of the two summands (after shifting to minimal atoms) are entire, zero-free, of exponential type; F = exp g, Borel-Carathéodory + Liouville (polynomial growth) make g affine; power-series uniqueness gives Poisson coefficients. Fubini on the product law gives that each summand lives on a shifted copy of N. Mathlib's Borel-Carathéodory and polynomial-growth Liouville made it short; no Hadamard factorization needed. Went through first time modulo name lookups."
+}
