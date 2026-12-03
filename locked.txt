@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+49fa7d5657b74000101061f21b423c6d1707e519d18584882070ae490d743147  Theorems/Raikov/A.lean
+d2d0b6ba8ede904362cdd890fde0dc89d18f9d20022e9ece6868c12effb0c427  Theorems/Raikov/B.lean
+4f93eb3c7e589f7bc4b21e7089be16ecc18e7f48fdbd11f19999a29e167e3ec9  Theorems/Raikov/Equiv.lean
